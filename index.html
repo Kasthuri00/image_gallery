@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- FILTER BUTTONS -->
+<div class="filters">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="animals">Animals</button>
+    <button data-filter="flowers">Flowers</button>
+    <button data-filter="food">Food</button>
+    <button data-filter="nature">Nature</button>
+    <button data-filter="vehicles">Vehicles</button>
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+
+    <!-- ANIMALS (5) -->
+    <div class="gallery-item animals"><img src="images/ani1.jpeg"></div>
+    <div class="gallery-item animals"><img src="images/ani2.jpeg"></div>
+    <div class="gallery-item animals"><img src="images/ani3.jpeg"></div>
+    <div class="gallery-item animals"><img src="images/ani4.jpeg"></div>
+    <div class="gallery-item animals"><img src="images/ani5.jpeg"></div>
+
+    <!-- FLOWERS (5) -->
+    <div class="gallery-item flowers"><img src="images/flow1.jpeg"></div>
+    <div class="gallery-item flowers"><img src="images/flow2.jpeg"></div>
+    <div class="gallery-item flowers"><img src="images/flow3.jpeg"></div>
+    <div class="gallery-item flowers"><img src="images/flow4.jpeg"></div>
+    <div class="gallery-item flowers"><img src="images/flow5.jpeg"></div>
+
+    <!-- FOOD (5) -->
+    <div class="gallery-item food"><img src="images/food1.jpeg"></div>
+    <div class="gallery-item food"><img src="images/food2.jpeg"></div>
+    <div class="gallery-item food"><img src="images/food3.jpeg"></div>
+    <div class="gallery-item food"><img src="images/food4.jpeg"></div>
+    <div class="gallery-item food"><img src="images/food5.jpeg"></div>
+
+    <!-- NATURE (5) -->
+    <div class="gallery-item nature"><img src="images/nature1.jpeg"></div>
+    <div class="gallery-item nature"><img src="images/nature2.jpeg"></div>
+    <div class="gallery-item nature"><img src="images/nature3.jpeg"></div>
+    <div class="gallery-item nature"><img src="images/nature4.jpeg"></div>
+    <div class="gallery-item nature"><img src="images/nature5.jpeg"></div>
+
+    <!-- VEHICLES (5) -->
+    <div class="gallery-item vehicles"><img src="images/vehi1.jpeg"></div>
+    <div class="gallery-item vehicles"><img src="images/vehi2.jpeg"></div>
+    <div class="gallery-item vehicles"><img src="images/vehi3.jpeg"></div>
+    <div class="gallery-item vehicles"><img src="images/vehi4.jpeg"></div>
+    <div class="gallery-item vehicles"><img src="images/vehi5.jpeg"></div>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <span class="prev">&#10094;</span>
+    <img class="lightbox-img">
+    <span class="next">&#10095;</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
